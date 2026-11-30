@@ -1,0 +1,52 @@
+/* Giao diện chung cho các trang con tikila.vn (cùng màu với trang chủ) */
+:root{color-scheme:light;--ink:#0d1a33;--mute:#53627f;--navy:#071d4a;--blue:#0e66cc;--org:#f7811e;--soft:#eef4ff;--line:#d9e3f5;--card:#fff}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.65 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;height:auto;display:block;border-radius:14px}
+a{color:var(--blue)}
+.band{padding:clamp(32px,5vw,64px) max(5vw,16px)}
+.wrap{max-width:1040px;margin:0 auto}
+header{position:sticky;top:0;z-index:10;background:var(--navy);color:#fff}
+.nav{max-width:1240px;margin:0 auto;display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:8px;color:#fff;text-decoration:none}
+.logo img{width:34px;height:34px;border-radius:8px}
+.logo b{display:block;font-size:17px;line-height:1}.logo span{font-size:10px;letter-spacing:.18em;opacity:.8}
+nav{display:flex;gap:18px;flex-wrap:wrap;flex:1}
+nav a{color:#dce7ff;text-decoration:none;font-weight:600;font-size:15px}
+nav a:hover,nav a[aria-current]{color:#fff;text-decoration:underline;text-underline-offset:6px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;text-decoration:none;font-weight:700;white-space:nowrap}
+.btn.sm{min-height:40px;padding:0 18px}
+.btn.o{background:var(--org);color:#fff}
+.btn.g{background:#fff;color:var(--navy)}
+.hero{background:linear-gradient(160deg,var(--navy),#0f3480);color:#fff}
+.hero h1{font-size:clamp(28px,4.4vw,48px);line-height:1.12;font-weight:800;letter-spacing:-.02em;margin:6px 0 14px}
+.hero .lead{font-size:18px;color:#cfdcf7;max-width:720px;margin:0}
+.crumb{font-size:14px;color:#a9bde3;margin:0}.crumb a{color:#a9bde3}
+.prose h2{font-size:clamp(22px,2.6vw,30px);line-height:1.2;margin:40px 0 12px}
+.prose h3{font-size:18px;margin:0 0 6px}
+.prose li{margin-bottom:6px}
+.prose figure{margin:28px 0}.prose figcaption{font-size:14px;color:var(--mute);margin-top:6px}
+.hero-img{margin-top:0!important}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:16px 0}
+.grid.two{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.card{background:var(--soft);border:1px solid var(--line);border-radius:16px;padding:20px}
+.card p{margin:0}
+.big{font-size:30px;font-weight:800;color:var(--navy);margin:4px 0!important}.big a{color:inherit;text-decoration:none}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:15px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--soft)}
+.steps{counter-reset:s;list-style:none;padding:0}
+.steps li{counter-increment:s;position:relative;padding:4px 0 10px 48px}
+.steps li::before{content:counter(s);position:absolute;left:0;top:2px;width:34px;height:34px;border-radius:50%;background:var(--org);color:#fff;font-weight:800;display:grid;place-items:center}
+details{border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:10px 0;background:#fff}
+summary{font-weight:700;cursor:pointer}
+details p{margin:10px 0 0}
+.cta{background:var(--soft);text-align:center}
+.cta h2{font-size:clamp(22px,3vw,32px);margin:0 0 8px}
+.ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:18px}
+.cta .btn.g{border:2px solid var(--navy)}
+footer{background:var(--navy);color:#cfdcf7;font-size:15px}
+footer a{color:#fff}
+.foot{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
+.flinks{display:flex;flex-direction:column;gap:4px}
+@media (max-width:640px){nav{order:3;flex-basis:100%;gap:12px}.btn{white-space:normal;text-align:center}}

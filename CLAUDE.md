@@ -16,6 +16,7 @@
 - Máy tự khởi động sau khi thanh toán thành công. Cần **Wi-Fi** để hiện QR và xác nhận thanh toán.
 - Chủ trọ **tự đặt và thay đổi giá mỗi lượt giặt**; xem doanh thu qua website (có thể chia sẻ tài khoản xem); khởi động máy từ xa hoặc trên **màn hình cảm ứng 2.8 inch**.
 - Lắp được cho hầu hết máy giặt phổ thông và cả **máy sấy**.
+- Đã lắp thực tế: LG lồng ngang 9 kg, LG lồng đứng 10/11/15/17 kg; máy sấy Toshiba 7 kg, Aqua 7 kg; Aqua lồng đứng và lồng ngang. Hầu như mọi dòng máy trên thị trường đều gắn được.
 - Máy lồng ngang: 3 chương trình (giặt nhanh, giặt thường, giặt chuyên sâu), nâng lên 4–5 tùy model.
 
 ### Điểm mạnh khi giới thiệu
@@ -34,7 +35,7 @@
 - Giá **đã bao gồm công lắp đặt**. Có hợp đồng mua bán và hóa đơn đầy đủ. **Không trả góp.**
 - Không cộng dồn thành tổng tiền lớn cho nhiều máy (con số lớn làm chủ trọ sợ). Trình bày phí dịch vụ nhẹ nhàng, không tạo cảm giác "chồng phí".
 - Không đóng phí dịch vụ thì hệ thống ngừng hoạt động. Nhân viên sẽ gọi báo khi đến hạn.
-- Phí nhận tiền trực tiếp **1,5% là của payOS** (cổng thanh toán đối tác, không phải TIKILA). Nhận tiền qua Kiên Long Bank qua payOS hiện có gói miễn phí tới 1.000 giao dịch, hết thì gia hạn; sau đó chủ trọ nạp trước cho payOS.
+- Phí nhận tiền trực tiếp **1,5% là của payOS** (cổng thanh toán đối tác, không phải TIKILA). Miễn phí **600 giao dịch đầu tiên** khi nhận tiền qua ACB, MB, BIDV, Kiên Long Bank, OCB, MSB (Hàng Hải). Riêng Kiên Long Bank lấy thêm được từng gói 1.000 giao dịch miễn phí; hết thì chủ trọ nạp trước cho payOS.
 - Chuyển tiền qua VNPAY không chạy cuối tuần và ngày lễ.
 
 ## 4. Quy trình bán hàng
