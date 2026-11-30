@@ -50,5 +50,5 @@ Google tìm trang mới nhanh hơn khi trang chủ có link tới. Thêm vào ch
 3. Vài ngày sau: mục "Cải tiến" → "Câu hỏi thường gặp" (FAQ) xem có lỗi không.
 
 ## Còn thiếu, cần anh Nghĩa bổ sung
-- Địa chỉ văn phòng/kho và giờ làm việc (trang Liên hệ, cần cho Google Business Profile) — đang để `TODO(TIKILA)` trong `_tao-trang.py`.
+- Giờ làm việc (trang Liên hệ, cần cho Google Business Profile) — đang để `TODO(TIKILA)` trong `_tao-trang.py`.
 - Danh sách model máy giặt cụ thể đã lắp được (trang Hướng dẫn lắp đặt).

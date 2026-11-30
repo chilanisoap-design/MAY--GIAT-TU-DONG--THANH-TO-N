@@ -405,7 +405,12 @@ PAGES["/lien-he/"] = page(
   <div class="card"><h3>Miền Bắc</h3><p class="big"><a href="tel:0776221555">0776 221 555</a></p><p>Gọi hoặc nhắn <a href="https://zalo.me/0776221555" rel="nofollow">Zalo</a>. Bắc Ninh, Bắc Giang, Hà Nội và các tỉnh phía Bắc.</p></div>
   <div class="card"><h3>Miền Nam</h3><p class="big"><a href="tel:0383838887">0383 838 887</a></p><p>Gọi hoặc nhắn <a href="https://zalo.me/0383838887" rel="nofollow">Zalo</a>. TP.HCM, Bình Dương, Đồng Nai và các tỉnh phía Nam.</p></div>
 </div>
-<!-- TODO(TIKILA): thêm địa chỉ văn phòng/kho và giờ làm việc khi anh Nghĩa xác nhận (cần cho Google Business Profile). -->
+<h2>Văn phòng</h2>
+<div class="grid two">
+  <div class="card"><h3>TP. Hồ Chí Minh</h3><p>153/10 Thạnh Xuân 25, phường Thới An, TP. Hồ Chí Minh</p></div>
+  <div class="card"><h3>Hà Nội</h3><p>Số 19, đường Nước Phần Lan kéo dài, Tây Hồ, Hà Nội</p></div>
+</div>
+<!-- TODO(TIKILA): thêm giờ làm việc khi anh Nghĩa xác nhận (cần cho Google Business Profile). -->
 <p>Bạn cũng có thể nhắn tin qua <a href="https://www.facebook.com/profile.php?id=100076597380553" rel="noopener">Fanpage Máy giặt tự động</a> hoặc <a href="/#lien-he">để lại số điện thoại trên trang chủ</a>, nhân viên sẽ gọi lại.</p>
 
 <h2>Lắp đặt toàn quốc</h2>
@@ -430,7 +435,12 @@ PAGES["/lien-he/"] = page(
     "Liên hệ",
     extra_ld=[{
         "@type": "ContactPage", "url": f"{SITE}/lien-he/",
-        "about": {"@id": f"{SITE}/#org"},
+        "about": {"@id": f"{SITE}/#org", "@type": "Organization", "name": "TIKILA Smart Pay",
+                  "address": [
+                      {"@type": "PostalAddress", "streetAddress": "153/10 Thạnh Xuân 25, phường Thới An",
+                       "addressLocality": "TP. Hồ Chí Minh", "addressCountry": "VN"},
+                      {"@type": "PostalAddress", "streetAddress": "Số 19, đường Nước Phần Lan kéo dài",
+                       "addressLocality": "Tây Hồ, Hà Nội", "addressCountry": "VN"}]},
     }],
     cta=False,
 )
