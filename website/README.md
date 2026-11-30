@@ -49,5 +49,3 @@ Google tìm trang mới nhanh hơn khi trang chủ có link tới. Thêm vào ch
 2. Kiểm tra URL → dán từng trang mới → "Yêu cầu lập chỉ mục".
 3. Vài ngày sau: mục "Cải tiến" → "Câu hỏi thường gặp" (FAQ) xem có lỗi không.
 
-## Còn thiếu, cần anh Nghĩa bổ sung
-- Danh sách model máy giặt cụ thể đã lắp được (trang Hướng dẫn lắp đặt).
