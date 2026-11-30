@@ -202,7 +202,7 @@ PAGES["/bang-gia/"] = page(
 <p>Khi gần đến hạn, nhân viên TIKILA sẽ gọi báo trước. Nếu không gia hạn, hệ thống tạm ngừng cho đến khi đóng phí.</p>
 
 <h2>Phí nhận tiền của cổng thanh toán</h2>
-<p>Tiền giặt đi qua cổng thanh toán đối tác về tài khoản của bạn. Phí nhận tiền trực tiếp vào ngân hàng là <strong>1,5% mỗi giao dịch, do cổng thanh toán payOS thu</strong>, không phải TIKILA. Hiện có gói miễn phí số giao dịch ban đầu khi nhận tiền qua Kiên Long Bank. Kỹ thuật sẽ hướng dẫn bạn chọn cách nhận tiền phù hợp khi lắp. Chuyển tiền qua VNPAY không chạy cuối tuần và ngày lễ.</p>
+<p>Tiền giặt đi qua cổng thanh toán đối tác về tài khoản của bạn. Phí nhận tiền trực tiếp vào ngân hàng là <strong>1,5% mỗi giao dịch, do cổng thanh toán payOS thu</strong>, không phải TIKILA. Miễn phí <strong>600 giao dịch đầu tiên</strong> khi nhận tiền qua ACB, MB, BIDV, Kiên Long Bank, OCB và MSB (Hàng Hải). Riêng Kiên Long Bank, chủ trọ còn đăng ký thêm được từng gói 1.000 giao dịch miễn phí. Kỹ thuật sẽ hướng dẫn bạn chọn cách nhận tiền phù hợp khi lắp. Chuyển tiền qua VNPAY không chạy cuối tuần và ngày lễ.</p>
 
 <h2>Giá đã gồm những gì?</h2>
 <ul>
@@ -316,8 +316,15 @@ PAGES["/huong-dan-lap-dat/"] = page(
   <tr><td>Máy giặt lồng ngang</td><td>Có</td><td>Thiết bị 2.990.000đ/máy. 3 chương trình (nhanh, thường, chuyên sâu), một số model 4 đến 5</td></tr>
   <tr><td>Máy sấy</td><td>Có</td><td>Báo giá theo loại máy</td></tr>
 </table>
-<p>Các hãng TIKILA đã lắp thực tế gồm <strong>LG, Samsung, Toshiba</strong> và máy sấy <strong>Aqua</strong>. Nếu mua máy mới để kinh doanh, TIKILA khuyên dùng máy bền như <strong>LG truyền động trực tiếp (Inverter Direct Drive)</strong> vì chạy nhiều lượt mỗi ngày vẫn ổn định.</p>
-<!-- TODO(TIKILA): bổ sung danh sách model cụ thể đã lắp được, nếu anh Nghĩa cung cấp. -->
+<h3>Các dòng máy TIKILA đã lắp thực tế</h3>
+<table>
+  <tr><th>Hãng</th><th>Dòng máy</th></tr>
+  <tr><td>LG</td><td>Máy giặt lồng ngang 9 kg; máy giặt lồng đứng 10 kg, 11 kg, 15 kg, 17 kg</td></tr>
+  <tr><td>Aqua</td><td>Máy giặt lồng đứng và lồng ngang; máy sấy 7 kg</td></tr>
+  <tr><td>Toshiba</td><td>Máy sấy 7 kg; máy giặt lồng đứng</td></tr>
+  <tr><td>Samsung</td><td>Máy giặt lồng ngang</td></tr>
+</table>
+<p>Ngoài các dòng trên, <strong>hầu như mọi dòng máy giặt, máy sấy phổ thông trên thị trường đều gắn được</strong>. Nếu mua máy mới để kinh doanh, TIKILA khuyên dùng máy bền như <strong>LG truyền động trực tiếp (Inverter Direct Drive)</strong> vì chạy nhiều lượt mỗi ngày vẫn ổn định.</p>
 <p>Chưa chắc máy của bạn có lắp được không? Gửi ảnh tem máy qua Zalo <a href="https://zalo.me/0776221555" rel="nofollow">miền Bắc 0776 221 555</a> hoặc <a href="https://zalo.me/0383838887" rel="nofollow">miền Nam 0383 838 887</a> để kỹ thuật kiểm tra miễn phí.</p>
 
 <figure><img src="/media/site/thuc-te-3.jpg" alt="Máy giặt quét mã QR TIKILA lắp thực tế tại khu trọ" loading="lazy"><figcaption>Hình ảnh lắp đặt thực tế.</figcaption></figure>
@@ -359,7 +366,7 @@ FAQ = [
     ("Tiền giặt về tài khoản của ai?",
      "Tiền về thẳng tài khoản ngân hàng của chủ trọ qua cổng thanh toán đối tác. TIKILA không giữ tiền của bạn."),
     ("Có mất phí giao dịch khi khách thanh toán không?",
-     "Nếu nhận tiền trực tiếp vào ngân hàng, cổng thanh toán payOS thu phí 1,5% mỗi giao dịch, khoản này không phải của TIKILA. Hiện có gói miễn phí số giao dịch ban đầu khi nhận tiền qua Kiên Long Bank. Kỹ thuật sẽ tư vấn cách nhận tiền phù hợp."),
+     "Nếu nhận tiền trực tiếp vào ngân hàng, cổng thanh toán payOS thu phí 1,5% mỗi giao dịch, khoản này không phải của TIKILA. Miễn phí 600 giao dịch đầu tiên khi nhận tiền qua ACB, MB, BIDV, Kiên Long Bank, OCB và MSB (Hàng Hải). Riêng Kiên Long Bank còn đăng ký thêm được từng gói 1.000 giao dịch miễn phí. Kỹ thuật sẽ tư vấn cách nhận tiền phù hợp."),
     ("Khách thuê có phải cài ứng dụng không?",
      "Không. Khách chỉ cần quét mã QR bằng ví điện tử hoặc app ngân hàng sẵn có trên điện thoại."),
     ("Có cần Wi-Fi không?",
