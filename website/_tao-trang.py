@@ -4,7 +4,7 @@ import json, os, sys, html
 
 OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.dirname(os.path.abspath(__file__))
 SITE = "https://tikila.vn"
-TODAY = "2026-11-30"
+TODAY = __import__("datetime").date.today().isoformat()
 
 NAV = [
     ("/thiet-bi-thanh-toan-may-giat/", "Sản phẩm"),
@@ -29,8 +29,9 @@ CTA = """
 
 def page(slug, title, desc, h1, lead, body, crumb, extra_ld=None, cta=True):
     url = f"{SITE}{slug}"
+    cur = ' aria-current="page"'
     nav = "".join(
-        f'<a href="{h}"{" aria-current=\"page\"" if h == slug else ""}>{t}</a>' for h, t in NAV
+        f'<a href="{h}"{cur if h == slug else ""}>{t}</a>' for h, t in NAV
     )
     ld = [{
         "@type": "BreadcrumbList",
